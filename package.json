@@ -1,0 +1,19 @@
+{
+  "name": "native-typescript-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A TypeScript HTTP service executed directly by Node.js",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "check": "tsc --noEmit"
+  },
+  "engines": {
+    "node": "23.6.x"
+  },
+  "devDependencies": {
+    "@types/node": "22.14.0",
+    "typescript": "5.8.3"
+  }
+}
